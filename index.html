@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jéan Marie Beauty | Launching Soon</title>
+  <meta name="description" content="JÉAN MARIE Beauty is launching soon with hydrating glossy lip butters: Strawberry Matcha and Vanilla Bean." />
+  <meta property="og:title" content="Jéan Marie Beauty | Launching Soon" />
+  <meta property="og:description" content="Join the waitlist for JÉAN MARIE Beauty." />
+  <meta property="og:image" content="jean-marie-landing-page.png" />
+  <style>
+    :root { --ink:#3a2018; --cream:#fbf7f1; --line:#9b7a68; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--cream); color:var(--ink); font-family: Georgia, 'Times New Roman', serif; }
+    .page { width:min(100%, 990px); margin:0 auto; position:relative; box-shadow:0 20px 60px rgba(58,32,24,.08); }
+    .hero-image { display:block; width:100%; height:auto; }
+    .hotspot { position:absolute; display:block; border:0; background:transparent; cursor:pointer; text-indent:-9999px; overflow:hidden; }
+    .privacy-hotspot  { left:4%;    top:91.2%; width:13%;  height:2%; }
+    .terms-hotspot    { left:19%;   top:91.2%; width:15%;  height:2%; }
+    .shipping-hotspot { left:36%;   top:91.2%; width:14%;  height:2%; }
+    .waitlist-hotspot { left:31.8%; top:28.95%; width:35.5%; height:4.35%; }
+    .ig-hotspot { left:33.5%; top:52.6%; width:5.2%; height:2%; }
+    .tt-hotspot { left:43.8%; top:52.6%; width:4.6%; height:2%; }
+    .email-hotspot { left:54.0%; top:52.6%; width:8.8%; height:2%; }
+    .contact-hotspot { left:85.6%; top:91.2%; width:7.5%; height:2%; }
+    .email-footer-hotspot { left:31.5%; top:94.2%; width:37%; height:2.2%; }
+    .modal { position:fixed; inset:0; display:none; align-items:center; justify-content:center; padding:24px; background:rgba(45,28,22,.35); z-index:10; }
+    .modal:target { display:flex; }
+    .modal-card { width:min(92vw, 470px); background:#fffaf5; border:1px solid rgba(58,32,24,.28); padding:34px 30px 28px; text-align:center; box-shadow:0 20px 60px rgba(0,0,0,.18); }
+    .modal-card h1 { margin:0 0 10px; font-size:28px; letter-spacing:.16em; font-weight:400; text-transform:uppercase; }
+    .modal-card p { margin:0 0 22px; line-height:1.5; font-family: Arial, sans-serif; font-size:14px; color:#4b352f; }
+    label { display:block; text-align:left; font-family:Arial, sans-serif; font-size:12px; letter-spacing:.12em; text-transform:uppercase; margin:14px 0 6px; }
+    input { width:100%; padding:13px 12px; border:1px solid rgba(58,32,24,.45); background:#fff; font-size:16px; }
+    button { margin-top:20px; width:100%; padding:14px 18px; background:transparent; color:var(--ink); border:1px solid rgba(58,32,24,.75); letter-spacing:.22em; text-transform:uppercase; cursor:pointer; }
+    .close { display:inline-block; margin-top:18px; color:var(--ink); font-family:Arial, sans-serif; font-size:13px; text-decoration:none; }
+    .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+    .modal-card h2 { margin:0 0 16px; font-size:20px; letter-spacing:.14em; font-weight:400; text-transform:uppercase; }
+    .modal-body { max-height:55vh; overflow-y:auto; text-align:left; font-family:Arial, sans-serif; font-size:13px; line-height:1.65; color:#4b352f; padding-right:6px; }
+    .modal-body p { margin:0 0 14px; }
+    .modal-body h3 { margin:18px 0 8px; font-size:13px; letter-spacing:.12em; text-transform:uppercase; font-family:Arial, sans-serif; font-weight:700; color:var(--ink); }
+    .contact-email { font-family:Arial, sans-serif; font-size:15px; margin:16px 0 8px; color:var(--ink); }
+    .contact-email a { color:var(--ink); }
+  </style>
+</head>
+<body>
+  <main class="page" aria-label="Jéan Marie Beauty landing page">
+    <img class="hero-image" src="jean-marie-landing-page.png" alt="JÉAN MARIE Beauty launching soon landing page featuring hydrating glossy lip butters Strawberry Matcha and Vanilla Bean." />
+    <a class="hotspot waitlist-hotspot" href="#waitlist">Join Waitlist</a>
+    <a class="hotspot ig-hotspot" href="https://instagram.com/jeanmariebeautybrand" target="_blank" rel="noopener">Instagram</a>
+    <a class="hotspot tt-hotspot" href="https://tiktok.com/@jeanmariebeautybrand" target="_blank" rel="noopener">TikTok</a>
+    <a class="hotspot email-hotspot" href="mailto:jeanmariebeautybrand@gmail.com">Email</a>
+    <a class="hotspot privacy-hotspot" href="#privacy-modal">Privacy Policy</a>
+    <a class="hotspot terms-hotspot" href="#terms-modal">Terms of Service</a>
+    <a class="hotspot shipping-hotspot" href="#shipping-modal">Shipping Policy</a>
+    <a class="hotspot contact-hotspot" href="#contact-modal">Contact</a>
+    <a class="hotspot email-footer-hotspot" href="mailto:jeanmariebeautybrand@gmail.com">jeanmariebeautybrand@gmail.com</a>
+    <div aria-hidden="true" style="position:absolute;left:0;right:0;top:97.2%;bottom:0;background:var(--cream);display:flex;align-items:center;justify-content:center;z-index:1;">
+      <span style="font-family:Arial,sans-serif;font-size:9px;letter-spacing:.09em;text-transform:uppercase;color:#9e8e80;">© 2026 JEAN MARIE BEAUTY. ALL RIGHTS RESERVED</span>
+    </div>
+  </main>
+
+  <section id="waitlist" class="modal" aria-modal="true" role="dialog" aria-labelledby="waitlist-title">
+    <div class="modal-card">
+      <h1 id="waitlist-title">Join Waitlist</h1>
+      <p>Be first to know when JÉAN MARIE Beauty launches.</p>
+      <form name="waitlist" method="POST" data-netlify="true">
+        <input type="hidden" name="form-name" value="waitlist" />
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" autocomplete="name" />
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required />
+        <button type="submit">Submit</button>
+      </form>
+      <a class="close" href="#">Close</a>
+    </div>
+  </section>
+  <section id="privacy-modal" class="modal" aria-modal="true" role="dialog" aria-labelledby="privacy-title">
+    <div class="modal-card">
+      <h2 id="privacy-title">Privacy Policy</h2>
+      <div class="modal-body">
+        <p>JEAN MARIE respects your privacy.</p>
+        <p>When you sign up for our waitlist, we collect basic information such as your name, email address, and phone number. This information is used only to send you updates about product launches, early access, and brand communications.</p>
+        <p>We do not sell or share your personal information with third parties.</p>
+        <p>By joining our waitlist, you agree to receive emails and, if provided, text messages from JÉAN MARIE regarding product updates and launches. You may unsubscribe at any time.</p>
+        <p>If you have any questions about your data, you can contact us at any time.</p>
+      </div>
+      <a class="close" href="#">Close</a>
+    </div>
+  </section>
+
+  <section id="terms-modal" class="modal" aria-modal="true" role="dialog" aria-labelledby="terms-title">
+    <div class="modal-card">
+      <h2 id="terms-title">Terms of Service</h2>
+      <div class="modal-body">
+        <p>By joining the JEAN MARIE waitlist, you acknowledge that this is an early access list and not a purchase agreement.</p>
+        <p>We reserve the right to update, change, or modify product availability, pricing, and launch timing at any time without notice.</p>
+        <p>Access to early product releases is limited and not guaranteed.</p>
+        <p>By submitting your information, you agree to receive communications from JEAN MARIE including email and SMS updates if you provide a phone number.</p>
+        <h3>SMS Terms</h3>
+        <p>By providing your phone number, you consent to receive text messages from JÉAN MARIE regarding product launches, updates, and exclusive early access.</p>
+        <p>Message frequency may vary. Message and data rates may apply.</p>
+        <p>You can opt out at any time by replying STOP.</p>
+        <p>For help, reply HELP.</p>
+      </div>
+      <a class="close" href="#">Close</a>
+    </div>
+  </section>
+
+  <section id="shipping-modal" class="modal" aria-modal="true" role="dialog" aria-labelledby="shipping-title">
+    <div class="modal-card">
+      <h2 id="shipping-title">Shipping Policy</h2>
+      <p>Coming Soon</p>
+      <a class="close" href="#">Close</a>
+    </div>
+  </section>
+
+  <section id="contact-modal" class="modal" aria-modal="true" role="dialog" aria-labelledby="contact-title">
+    <div class="modal-card">
+      <h2 id="contact-title">Contact</h2>
+      <p class="contact-email">Email: <a href="mailto:Jeanmariebeautybrand@gmail.com">Jeanmariebeautybrand@gmail.com</a></p>
+      <a class="close" href="#">Close</a>
+    </div>
+  </section>
+</body>
+</html>
